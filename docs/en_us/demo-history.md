@@ -34,11 +34,11 @@ After Team Cherry announced **Cherry Time**, the page showed a countdown to **No
 
 ### 4. Official Sea of Sorrow release-date countdown
 
-![Current single-card countdown for the officially announced December 11, 2026 release date](../../demo/demo_wait_1211.png)
+![Historical single-card countdown for the officially announced December 11, 2026 release date](../../demo/demo_wait_1211.png)
 
 File: [`demo_wait_1211.png`](../../demo/demo_wait_1211.png)
 
-This is the updated countdown after Team Cherry announced **December 11, 2026** as the Sea of Sorrow release date. Because the exact launch time was not announced, the countdown covers the full December 11 calendar day and ends at **00:00 on December 12 in Australia/Adelaide**. That boundary is the end of the countdown window, not a claim that the DLC launches at midnight. The image also includes links to the original teaser and launch trailer.
+This was the updated countdown after Team Cherry announced **December 11, 2026** as the Sea of Sorrow release date. Because the exact launch time was not announced, the countdown covers the full December 11 calendar day and ends at **00:00 on December 12 in Australia/Adelaide**. That boundary is the end of the countdown window, not a claim that the DLC launches at midnight. The image also includes links to the original teaser and launch trailer.
 
 ## Simulated state previews
 
@@ -63,3 +63,7 @@ This preview demonstrates the release celebration shown after a maintainer marks
 - Files in `demo/` are retained as visual records; do not delete or overwrite an older screenshot just because the live design changes.
 - A screenshot may show a simulated date or state. Check its caption before treating any displayed date or release status as current.
 - The current public countdown is described in the root [README](../../README.md) and [繁體中文 README](../../README_zh_tw.md).
+
+## Official launch-time update (December 11, 2026)
+
+Team Cherry announced 15:00 UTC (December 11, 23:00 Taipei; December 12, 01:30 Adelaide). The live site now uses this instant; the screenshots above remain historical records.

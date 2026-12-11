@@ -22,12 +22,13 @@ const formatter = new Intl.DateTimeFormat("en-GB", {
 });
 
 type SimulationMode = "auto" | "custom";
+const officialLaunchAt = "2026-12-11T15:00:00Z"; // Team Cherry: Dec 11, 7 AM PT / 10 AM ET / Dec 12, midnight JST.
 const simulationSettings: SimulationSettings = {
   mode: "auto", // Use "custom" to preview the date below.
   date: "2026-12-01", // Custom start date in YYYY-MM-DD format, at Adelaide midnight.
   dlcReleased: false, // Manual override for preview or an earlier confirmed release.
-  dlcAutoReleaseAt: "2026-12-12T00:00:00+08:00", // Site-side fallback; midnight in Taiwan, not an official launch-time claim.
-  dlcReleasedAt: "2026-12-12T00:00:00+08:00", // Elapsed-time origin; replace with the actual launch time if confirmed earlier.
+  dlcAutoReleaseAt: officialLaunchAt, // Switch at the announced launch instant.
+  dlcReleasedAt: officialLaunchAt, // Elapsed-time origin.
   dlcAnnouncementUrl: "https://www.teamcherry.com.au/", // Full https:// URL of the release announcement. Leave empty to hide the button.
 };
 
@@ -49,8 +50,8 @@ export function adelaideMidnight(year: number, month: number, day: number): numb
   return current;
 }
 
-const dlcTarget = adelaideMidnight(2026, 12, 12);
-// Count through the full December 11 release date; overdue begins at the same Adelaide-midnight deadline.
+const dlcTarget = Date.parse(officialLaunchAt);
+// Countdown and optional overdue preview share the official launch instant.
 const overdueStartsAt = dlcTarget;
 const overdueArt = document.querySelector<HTMLElement>(".overdue-art");
 const overdueSince = document.querySelector<HTMLElement>(".overdue-since");

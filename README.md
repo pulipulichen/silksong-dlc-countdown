@@ -8,30 +8,23 @@
 
 ![Sea of Sorrow countdown — December 11, 2026](./demo/demo_wait_1211.png)
 
-An animated, multilingual **unofficial fan countdown** for *Hollow Knight: Silksong — Sea of Sorrow*. Team Cherry announced **December 11, 2026** as the release date for the free Sea of Sorrow expansion. The exact launch time and time zone were not announced.
+An animated, multilingual **unofficial fan countdown** for *Hollow Knight: Silksong — Sea of Sorrow*. Team Cherry has announced the official launch time for the free expansion.
 
 ## Current countdown
 
-- **Official release date:** December 11, 2026.
-- **Exact launch time:** Not announced.
-- **Countdown deadline:** **December 12, 2026, at 00:00 Australia/Adelaide** (December 11 at 21:30 in Taipei) — the instant December 11 ends. The countdown therefore covers the full December 11 calendar day; this is not a claim that the DLC launches at midnight.
-- **Overdue state:** If the DLC has not been marked as released by the Adelaide deadline, the overdue timer begins at that boundary and continues until the automatic Taiwan-time transition.
+- **Official launch:** December 11, 2026, 15:00 UTC (7 AM PT / 10 AM ET).
+- **Taipei:** December 11, 23:00.
+- **Japan:** December 12, 00:00.
+- **Adelaide:** December 12, 01:30.
+- **Automatic transition:** The countdown and elapsed timer share the same launch instant.
 
-> The [demo screenshot history](./docs/en_us/demo-history.md) documents the earlier countdown layouts and the simulated overdue/release screens preserved in `demo/`. These images are historical records or state previews; not all of them represent the current live schedule.
+> The [demo screenshot history](./docs/en_us/demo-history.md) preserves earlier countdown layouts and overdue/release previews. The screenshot above records the earlier date-only announcement, not the current settings.
 
 ## Countdown states
 
-1. **Sea of Sorrow countdown.** The single countdown card counts down through all of December 11 and reaches its deadline at Adelaide midnight as December 12 begins.
-2. **Overdue.** If the DLC has not been marked as released by the Adelaide deadline, the site switches to its overdue presentation and counts up from that boundary.
-3. **Release celebration.** The site automatically switches to its release celebration at December 12, 2026, 00:00 Taipei time and counts up from that configured instant. If the DLC is confirmed available earlier, the maintainer can set `dlcReleased: true` and update the release timestamp.
-
-## Official dates
-
-| Date | Meaning |
-| --- | --- |
-| **2026-12-11** | Team Cherry's announced Sea of Sorrow release date. The exact launch time and time zone have not been announced. The countdown deadline is 00:00 Adelaide time on December 12, when December 11 ends. |
-
-The announced release date and countdown deadline use the IANA **Australia/Adelaide** time zone, including daylight saving. The automatic site transition uses **Asia/Taipei (UTC+8)**.
+1. **Sea of Sorrow countdown.** Counts down to the official launch instant.
+2. **Overdue.** Retained for previews when the automatic transition is disabled.
+3. **Release celebration.** Automatically switches at the launch instant and counts up without a page reload.
 
 ## Official trailers
 
