@@ -1,8 +1,8 @@
 {
   "id": "/silksong-dlc-countdown/",
-  "name": "Sea of Sorrow Countdown",
-  "short_name": "Sea of Sorrow",
-  "description": "Unofficial countdown to Hollow Knight: Silksong's Sea of Sorrow DLC.",
+  "name": "Steelslayer Countdown",
+  "short_name": "Steelslayer",
+  "description": "Unofficial countdown to the end of 2027, the announced release year for Hollow Knight: Silksong - Steelslayer.",
   "start_url": "/silksong-dlc-countdown/",
   "scope": "/silksong-dlc-countdown/",
   "display": "standalone",

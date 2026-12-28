@@ -2,6 +2,7 @@
 
 ## Latest Week
 
+- [2026.12.28（Week 4）](changelog/CHANGELOG-2026.12.28.md)
 - [2026.12.7（Week 1）](changelog/CHANGELOG-2026.12.7.md)
 
 - [2026.11.23（Week 4）](changelog/CHANGELOG-2026.11.23.md)

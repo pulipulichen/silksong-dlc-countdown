@@ -15,27 +15,27 @@ type SimulationSettings = {
   dlcReleasedAt: string;
   dlcAnnouncementUrl: string;
 };
-const zone = "Australia/Adelaide";
+const zone = "Asia/Taipei";
 const formatter = new Intl.DateTimeFormat("en-GB", {
   timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit",
   hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",
 });
 
 type SimulationMode = "auto" | "custom";
-const officialLaunchAt = "2026-12-11T15:00:00Z"; // Team Cherry: Dec 11, 7 AM PT / 10 AM ET / Dec 12, midnight JST.
+const countdownTargetAt = "2028-01-01T00:00:00+08:00"; // Site-chosen end-of-2027 target in Taipei; not an official release date.
 const simulationSettings: SimulationSettings = {
   mode: "auto", // Use "custom" to preview the date below.
-  date: "2026-12-01", // Custom start date in YYYY-MM-DD format, at Adelaide midnight.
-  dlcReleased: false, // Manual override for preview or an earlier confirmed release.
-  dlcAutoReleaseAt: officialLaunchAt, // Switch at the announced launch instant.
-  dlcReleasedAt: officialLaunchAt, // Elapsed-time origin.
-  dlcAnnouncementUrl: "https://www.teamcherry.com.au/", // Full https:// URL of the release announcement. Leave empty to hide the button.
+  date: "2027-12-01", // Custom start date in YYYY-MM-DD format, at Taipei midnight.
+  dlcReleased: false, // Manually preview the release screen or mark a confirmed actual release.
+  dlcAutoReleaseAt: "", // No exact release date has been announced; do not auto-mark the expansion as released.
+  dlcReleasedAt: "", // The actual release instant is not known yet.
+  dlcAnnouncementUrl: "https://www.teamcherry.com.au/blog/holiday2026", // Official Steelslayer announcement.
 };
 
 const simulationStartedAt = Date.now();
 
-/** Convert midnight in Adelaide to a UTC timestamp, with local DST rules. */
-export function adelaideMidnight(year: number, month: number, day: number): number {
+/** Convert midnight in the countdown time zone to a UTC timestamp. */
+export function countdownZoneMidnight(year: number, month: number, day: number): number {
   const desiredWallTime = Date.UTC(year, month - 1, day);
   let current = desiredWallTime;
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -50,13 +50,13 @@ export function adelaideMidnight(year: number, month: number, day: number): numb
   return current;
 }
 
-const dlcTarget = Date.parse(officialLaunchAt);
-// Countdown and optional overdue preview share the official launch instant.
+const dlcTarget = Date.parse(countdownTargetAt);
+// The year-end target also marks when the post-target waiting message appears.
 const overdueStartsAt = dlcTarget;
 const overdueArt = document.querySelector<HTMLElement>(".overdue-art");
 const overdueSince = document.querySelector<HTMLElement>(".overdue-since");
 
-function parseAdelaideDate(value: string): number | null {
+function parseCountdownDate(value: string): number | null {
   const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
   if (!match) return null;
   const [, yearText, monthText, dayText] = match;
@@ -65,12 +65,12 @@ function parseAdelaideDate(value: string): number | null {
   date.setUTCFullYear(year, month - 1, day);
   date.setUTCHours(0, 0, 0, 0);
   if (date.getUTCFullYear() !== year || date.getUTCMonth() !== month - 1 || date.getUTCDate() !== day) return null;
-  return adelaideMidnight(year, month, day);
+  return countdownZoneMidnight(year, month, day);
 }
 
 function currentTime(): number {
   if (simulationSettings.mode !== "custom") return Date.now();
-  const start = parseAdelaideDate(simulationSettings.date);
+  const start = parseCountdownDate(simulationSettings.date);
   if (start === null) return Date.now();
   return start + Date.now() - simulationStartedAt;
 }
@@ -78,7 +78,7 @@ function currentTime(): number {
 function parseReleaseTime(value: string): number | null {
   // Require an explicit time zone so every visitor counts from the same instant.
   const match = /^(\d{4}-\d{2}-\d{2})T(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d(?:\.\d{1,3})?)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$/.exec(value.trim());
-  if (!match || parseAdelaideDate(match[1]) === null) return null;
+  if (!match || parseCountdownDate(match[1]) === null) return null;
   const timestamp = Date.parse(value.trim());
   return Number.isFinite(timestamp) ? timestamp : null;
 }
@@ -170,7 +170,7 @@ function update(): void {
     if (status && status.textContent !== label) status.textContent = label;
   }
 
-  const clock = document.querySelector<HTMLElement>("#adelaide-clock");
+  const clock = document.querySelector<HTMLElement>("#taipei-clock");
   if (clock) {
     clock.textContent = new Intl.DateTimeFormat("en-GB", {
       timeZone: zone, hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",
@@ -249,7 +249,7 @@ document.addEventListener("click", (event) => {
   if (!anchor) return;
   const url = new URL(anchor.href, location.href);
   if (!["http:", "https:"].includes(url.protocol)) return;
-  const isTrailer = /(?:youtube\.com|youtu\.be)$/.test(url.hostname) && /qDFEeeLy6ws/.test(url.href);
+  const isTrailer = /(?:youtube\.com|youtu\.be)$/.test(url.hostname) && /CEJm5_Rj8VY/.test(url.href);
   trackEvent(isTrailer ? "trailer_click" : "source_click", {
     link_url: url.href,
     link_domain: url.hostname,

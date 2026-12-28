@@ -4,37 +4,43 @@
 
 This guide is for maintainers. These settings are edited in source code; they are not controls available to website visitors.
 
-## Preview a date or the DLC release screen
+## Current countdown target
+
+Team Cherry announced that the free Steelslayer expansion is coming in 2027, without an exact date. The site uses **2028-01-01T00:00:00+08:00** (the first instant of 2028 in Taipei, immediately after the final second of 2027) as an unofficial year-end countdown target. This is not an official release date.
+
+The automatic release transition is disabled until Team Cherry announces an actual release instant. When the year-end target passes, the site switches to a waiting message and does not claim the expansion has launched.
+
+## Preview a date or the release screen
 
 Edit the `simulationSettings` object near the top of `src/main.ts`:
 
 - `mode: "auto"` uses the current real time. Set it to `"custom"` to simulate `date` instead.
-- `date` uses `YYYY-MM-DD`. The simulated clock starts at **00:00 Australia/Adelaide time** on that date and advances in real time from when the page loads. If the date is invalid, the app falls back to the real current time.
-- `dlcReleased: true` is a manual override for previewing the localized release celebration or marking an earlier confirmed launch. Leave it `false` for the scheduled automatic transition.
-- `dlcAutoReleaseAt` is the automatic transition timestamp. The default is `2026-12-11T15:00:00Z` (December 11, 23:00 in Taipei). Include an explicit time zone; clear the value to disable the automatic transition.
-- `dlcReleasedAt` is the timestamp used as the origin of the elapsed-time counter. It defaults to the same instant as `dlcAutoReleaseAt`; replace it with the actual launch timestamp if an earlier launch is confirmed. If it is empty or invalid, the elapsed timer displays `--`.
-- `dlcAnnouncementUrl` accepts an absolute `http://` or `https://` URL for the announcement button. Leave it empty to hide the button.
+- `date` uses `YYYY-MM-DD`. The simulated clock starts at **00:00 Asia/Taipei** on that date and advances in real time from when the page loads. If the date is invalid, the app falls back to the real current time.
+- `dlcReleased: true` is a manual override for previewing the localized release celebration or marking an actual confirmed release. Leave it `false` until the expansion releases.
+- `dlcAutoReleaseAt` is the automatic transition timestamp. It is empty by default because there is no exact release date. Include an explicit time zone when setting it.
+- `dlcReleasedAt` is the timestamp used as the origin of the elapsed-time counter. It is empty until the actual release instant is known; if empty or invalid, the elapsed timer displays `--`.
+- `dlcAnnouncementUrl` is the official Team Cherry announcement and is shown in the release screen. It must be an absolute `http://` or `https://` URL.
 
-For example, this configuration previews the release celebration on December 1, 2026. The elapsed timer remains unset until a valid release timestamp is provided:
+For example, this configuration previews the release celebration on December 1, 2027. The elapsed timer remains unset until an actual release timestamp is provided:
 
 ```ts
 const simulationSettings: SimulationSettings = {
   mode: "custom",
-  date: "2026-12-01",
+  date: "2027-12-01",
   dlcReleased: true,
   dlcAutoReleaseAt: "",
   dlcReleasedAt: "",
-  dlcAnnouncementUrl: "",
+  dlcAnnouncementUrl: "https://www.teamcherry.com.au/blog/holiday2026",
 };
 ```
 
 To return to live time, change `mode` back to `"auto"`. Save the code and rebuild/deploy for the public website to use the change.
 
-## Change the built-in countdown dates
+## Change the built-in countdown target
 
-The official launch instant is defined by `officialLaunchAt` in `src/main.ts`: **2026-12-11T15:00:00Z** (December 11, 23:00 Taipei; December 12, 00:00 JST; December 12, 01:30 Adelaide).
+The year-end target is defined by `countdownTargetAt` in `src/main.ts` as **2028-01-01T00:00:00+08:00**. This is a Taipei-time boundary for the end of 2027, not a release date. If Team Cherry announces a specific release date, update the countdown target, release settings and all localized copy together.
 
-The countdown target, overdue boundary, automatic release transition and elapsed-time origin default to this same instant. The browser switches without a reload. Clear `dlcAutoReleaseAt` to preview the overdue state; use `dlcReleased: true` to preview the celebration. If Team Cherry revises the schedule, update `officialLaunchAt` and the localized copy together.
+The countdown target and the post-target waiting state share this boundary. The actual release celebration remains separate and is controlled by `dlcReleased` or a configured `dlcAutoReleaseAt`.
 
 ## Apply changes
 
