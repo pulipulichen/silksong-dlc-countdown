@@ -1,0 +1,14 @@
+---
+description: Use Japan Standard Time as the canonical timezone for Silksong countdowns
+globs: src/main.ts,src/i18n.ts,index.html,docs/**,README*.md,public/og-preview.svg
+alwaysApply: true
+---
+
+# Silksong Countdown Timezone Convention
+
+- Use Japan Standard Time (`Asia/Tokyo`, UTC+09:00) as the canonical timezone for countdown targets and displayed countdown clocks.
+- Preserve an exact official release timestamp when one is announced; convert it accurately to Japan time instead of rounding it to midnight.
+- When the official announcement gives only a release year, use January 1 at 00:00 JST after that year as the site's clearly labelled, unofficial year-end target. For the 2027 window, use `2028-01-01T00:00:00+09:00`.
+- For Traditional Chinese copy, show the corresponding Taiwan time when useful: Japan midnight on January 1 is 23:00 in Taiwan on December 31 of the previous year.
+- Keep page text, localized labels, accessibility text, metadata, social previews, documentation and PWA-facing descriptions consistent with the canonical time.
+- A year-end target is not proof of release. Do not automatically show an expansion as released at that boundary unless Team Cherry has announced that exact release time.

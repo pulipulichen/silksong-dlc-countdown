@@ -15,17 +15,17 @@ type SimulationSettings = {
   dlcReleasedAt: string;
   dlcAnnouncementUrl: string;
 };
-const zone = "Asia/Taipei";
+const zone = "Asia/Tokyo";
 const formatter = new Intl.DateTimeFormat("en-GB", {
   timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit",
   hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",
 });
 
 type SimulationMode = "auto" | "custom";
-const countdownTargetAt = "2028-01-01T00:00:00+08:00"; // Site-chosen end-of-2027 target in Taipei; not an official release date.
+const countdownTargetAt = "2028-01-01T00:00:00+09:00"; // Site-chosen end-of-2027 target at Japan midnight; not an official release date.
 const simulationSettings: SimulationSettings = {
   mode: "auto", // Use "custom" to preview the date below.
-  date: "2027-12-01", // Custom start date in YYYY-MM-DD format, at Taipei midnight.
+  date: "2027-12-01", // Custom start date in YYYY-MM-DD format, at Japan midnight.
   dlcReleased: false, // Manually preview the release screen or mark a confirmed actual release.
   dlcAutoReleaseAt: "", // No exact release date has been announced; do not auto-mark the expansion as released.
   dlcReleasedAt: "", // The actual release instant is not known yet.
@@ -170,7 +170,7 @@ function update(): void {
     if (status && status.textContent !== label) status.textContent = label;
   }
 
-  const clock = document.querySelector<HTMLElement>("#taipei-clock");
+  const clock = document.querySelector<HTMLElement>("#tokyo-clock");
   if (clock) {
     clock.textContent = new Intl.DateTimeFormat("en-GB", {
       timeZone: zone, hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",

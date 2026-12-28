@@ -8,12 +8,12 @@
 
 ![Archived Sea of Sorrow countdown preview](./demo/demo_wait_1211.png)
 
-An animated, multilingual **unofficial fan countdown** for *Hollow Knight: Silksong — Steelslayer*. Team Cherry announced that the free expansion featuring Steel Assassin Sharpe and his squad is coming in 2027, but has not announced an exact release date. The site uses **December 31, 2027 at 23:59:59 Taipei time** as an unofficial year-end target.
+An animated, multilingual **unofficial fan countdown** for *Hollow Knight: Silksong — Steelslayer*. Team Cherry announced that the free expansion featuring Steel Assassin Sharpe and his squad is coming in 2027, but has not announced an exact release date. The site uses **January 1, 2028 at 00:00 Japan time** as an unofficial year-end target (December 31, 2027 at 23:00 in Taiwan).
 
 ## Current countdown
 
 - **Official release window:** 2027; no exact release date has been announced.
-- **Site countdown target:** December 31, 2027, 23:59:59 Taipei time (January 1, 2028, 00:00).
+- **Site countdown target:** January 1, 2028, 00:00 Japan time (December 31, 2027, 23:00 Taiwan time).
 - **After the target:** The page says the year-end countdown ended and the release status is unconfirmed. It does not automatically claim the expansion has launched.
 
 > The image above and the [demo screenshot history](./docs/en_us/demo-history.md) preserve earlier Sea of Sorrow countdown layouts. The screenshot is an archive preview, not the current countdown.
