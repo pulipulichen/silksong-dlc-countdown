@@ -221,7 +221,7 @@ function applyPresentation(): void {
   const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
   if (description) description.content = isReleased ? copy.releasedIntro : isOverdue ? copy.overdueIntro : copy.intro;
   const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-  if (themeColor) themeColor.content = isReleased ? "#103e47" : isOverdue ? "#241620" : "#061117";
+  if (themeColor) themeColor.content = isReleased ? "#103e47" : isOverdue ? "#241620" : "#121212";
 }
 
 function setLocale(next: Locale): void {
@@ -269,11 +269,9 @@ function startAmbient(canvas: HTMLCanvasElement): void {
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
 
-  type Particle = { x: number; y: number; radius: number; speed: number; phase: number; gold: boolean };
-  type Ripple = { x: number; y: number; age: number };
+  type Particle = { x: number; y: number; radius: number; speed: number; phase: number; spark: boolean };
   let width = 0, height = 0;
   let particles: Particle[] = [];
-  let ripples: Ripple[] = [];
   let raf = 0;
   let lastFrame = 0;
   const frameInterval = 1000 / 30;
@@ -288,13 +286,13 @@ function startAmbient(canvas: HTMLCanvasElement): void {
     canvas.style.width = width + "px";
     canvas.style.height = height + "px";
     ctx!.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
-    const count = reduceMotion.matches ? 16 : width < 700 ? 24 : 48;
+    const count = reduceMotion.matches ? 10 : width < 700 ? 16 : 30;
     particles = Array.from({ length: count }, () => ({
       x: Math.random() * width, y: Math.random() * height,
-      radius: 0.4 + Math.random() * 1.6,
-      speed: 0.07 + Math.random() * 0.25,
+      radius: 0.35 + Math.random() * 1.05,
+      speed: 0.025 + Math.random() * 0.09,
       phase: Math.random() * Math.PI * 2,
-      gold: Math.random() > 0.75,
+      spark: Math.random() > 0.9,
     }));
   }
 
@@ -311,60 +309,8 @@ function startAmbient(canvas: HTMLCanvasElement): void {
     easedX += (pointerX - easedX) * .025;
     easedY += (pointerY - easedY) * .025;
 
-    const swell = (x: number, baseline: number, amplitude: number, phase: number): number =>
-      baseline
-      + Math.sin(x * 0.0075 + phase) * amplitude
-      + Math.sin(x * 0.018 - phase * 0.65) * amplitude * 0.34;
-
-    for (let layer = 0; !isOverdue && layer < 3; layer++) {
-      const baseline = height * (0.06 + layer * 0.1);
-      const amplitude = 12 + layer * 5;
-      const phase = seconds * (0.22 + layer * 0.04) + layer;
-      ctx.beginPath();
-      for (let x = 0; x <= width; x += 12) {
-        const y = swell(x, baseline, amplitude, phase);
-        if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-      }
-      ctx.strokeStyle = `rgba(176,228,220,${0.14 + layer * 0.05})`;
-      ctx.lineWidth = 1.15;
-      ctx.stroke();
-    }
-
-    for (let layer = 0; !isOverdue && layer < 3; layer++) {
-      const baseline = height * (0.56 + layer * 0.13);
-      const amplitude = 22 + layer * 7;
-      const phase = seconds * (0.32 + layer * 0.06) + layer * 1.4;
-      ctx.beginPath();
-      ctx.moveTo(0, height);
-      for (let x = 0; x <= width; x += 12) ctx.lineTo(x, swell(x, baseline, amplitude, phase));
-      ctx.lineTo(width, height);
-      ctx.closePath();
-      ctx.fillStyle = layer % 2 ? "rgba(56,150,156,0.07)" : "rgba(20,96,114,0.09)";
-      ctx.fill();
-      ctx.beginPath();
-      for (let x = 0; x <= width; x += 12) {
-        const y = swell(x, baseline, amplitude, phase);
-        if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-      }
-      ctx.strokeStyle = layer === 2 ? "rgba(214,190,132,0.28)" : "rgba(198,240,230,0.34)";
-      ctx.lineWidth = 1.5;
-      ctx.stroke();
-    }
-
-    ripples = isOverdue ? [] : ripples.filter((ripple) => ripple.age < 1);
-    for (const ripple of ripples) {
-      const progress = ripple.age;
-      const radius = 14 + progress * Math.min(width, height) * .22;
-      ctx.beginPath();
-      ctx.ellipse(ripple.x, ripple.y, radius, radius * .28, 0, 0, Math.PI * 2);
-      ctx.strokeStyle = `rgba(164,224,211,${(1 - progress) * .2})`;
-      ctx.lineWidth = 1;
-      ctx.stroke();
-      ripple.age += .009 * step;
-    }
-
     for (const p of particles) {
-      const opacity = .2 + .38 * (1 + Math.sin(seconds * .8 + p.phase)) / 2;
+      const opacity = .12 + .34 * (1 + Math.sin(seconds * .4 + p.phase)) / 2;
       ctx.beginPath();
       if (isOverdue) {
         ctx.ellipse(p.x + easedX * .1, p.y + easedY * .1, p.radius * .6, p.radius * 1.7, -.3, 0, Math.PI * 2);
@@ -372,13 +318,13 @@ function startAmbient(canvas: HTMLCanvasElement): void {
         ctx.arc(p.x + easedX * .1, p.y + easedY * .1, p.radius, 0, Math.PI * 2);
       }
       const color = isOverdue
-        ? p.gold ? "255,194,115" : "240,122,79"
-        : p.gold ? "246,197,126" : "125,234,210";
+        ? p.spark ? "255,194,115" : "240,122,79"
+        : p.spark ? "196,205,155" : "205,213,216";
       ctx.fillStyle = "rgba(" + color + "," + opacity.toFixed(3) + ")";
       ctx.fill();
       if (!reduceMotion.matches) {
         p.y -= p.speed * step;
-        p.x += Math.sin(seconds * .4 + p.phase) * .12 * step;
+        p.x += Math.sin(seconds * .25 + p.phase) * .035 * step;
         if (p.y < -4) { p.y = height + 4; p.x = Math.random() * width; }
         if (p.x < -4) p.x = width + 4;
         if (p.x > width + 4) p.x = -4;
@@ -403,11 +349,6 @@ function startAmbient(canvas: HTMLCanvasElement): void {
     pointerY = (event.clientY / height - .5) * 17;
     document.documentElement.style.setProperty("--mx", String(event.clientX / width - .5));
     document.documentElement.style.setProperty("--my", String(event.clientY / height - .5));
-  }, { passive: true });
-  window.addEventListener("pointerdown", (event) => {
-    if (isOverdue || reduceMotion.matches || !event.isPrimary || event.button !== 0) return;
-    ripples.push({ x: event.clientX, y: event.clientY, age: 0 });
-    if (ripples.length > 8) ripples.shift();
   }, { passive: true });
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) cancelAnimationFrame(raf); else restart();

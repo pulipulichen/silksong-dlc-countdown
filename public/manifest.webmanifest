@@ -6,8 +6,8 @@
   "start_url": "/silksong-dlc-countdown/",
   "scope": "/silksong-dlc-countdown/",
   "display": "standalone",
-  "background_color": "#061117",
-  "theme_color": "#061117",
+  "background_color": "#121212",
+  "theme_color": "#121212",
   "icons": [
     {
       "src": "./icon-192.png",

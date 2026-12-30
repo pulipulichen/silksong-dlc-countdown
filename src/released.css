@@ -1,4 +1,4 @@
-/* A brighter celebration of the same sea, silk, and gold countdown theme. */
+/* An alternate celebration when the expansion has actually been released. */
 .celebration { display: none; position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
 .release-badge[hidden],.reference[hidden] { display: none; }
 .release-badge { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; padding: 5px 9px; border: 1px solid #a4e3c866; border-radius: 20px; color: #c7f9df; background: #88e5bb12; font-size: 9px; font-weight: 700; letter-spacing: .12em; }
@@ -22,7 +22,7 @@ html[data-dlc-released="true"] .vignette { background: radial-gradient(ellipse a
 html[data-dlc-released="true"] .atmosphere--left { opacity: .35; background: radial-gradient(circle, #8bedd4, transparent 68%); }
 html[data-dlc-released="true"] .atmosphere--right { opacity: .3; background: radial-gradient(circle, #ffe0a7, transparent 68%); }
 html[data-dlc-released="true"] .celebration { display: block; }
-html[data-dlc-released="true"] .sea { filter: none; }
+html[data-dlc-released="true"] .steelwork { display: none; }
 html[data-dlc-released="true"] .main { padding-block: clamp(18px,3vh,36px); gap: clamp(18px,3vh,32px); }
 html[data-dlc-released="true"] .header-shell { color: #ffe4ad; filter: drop-shadow(0 0 15px #ffe5a84d); }
 html[data-dlc-released="true"] .hero h1 { color: #fffae9; text-shadow: 0 3px 45px #ffda9c2e; }

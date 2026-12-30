@@ -1,16 +1,16 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { Resvg } from "@resvg/resvg-js";
 
-// Keep installation icons in sync with the site's original shell artwork.
-const source = readFileSync(new URL("../public/favicon.svg", import.meta.url), "utf8");
+// All site and installation icons are derived from the approved SVG.
+const source = readFileSync(new URL("../src/assets/icon-2027-steelslayer.svg", import.meta.url), "utf8");
+writeFileSync(new URL("../dist/favicon.svg", import.meta.url), source);
+
 function render(filename, size, maskable = false) {
-  // An opaque full-bleed background avoids transparent corners on home screens.
-  // The maskable artwork fits within the central 80% safe-zone circle.
-  const svg = source
-    .replace('rx="13"', '')
-    .replace('translate(3 3) scale(.9)', maskable
-      ? 'translate(13 13) scale(.6)'
-      : 'translate(3 3) scale(.9)');
+  // Preserve the full approved icon normally. For maskable icons, use an
+  // opaque graphite canvas and fit the complete artwork inside the safe zone.
+  const svg = maskable
+    ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><rect width="512" height="512" fill="#121212"/><g transform="translate(51.2 51.2) scale(.8)">${source}</g></svg>`
+    : source;
   const png = new Resvg(svg, { fitTo: { mode: "width", value: size } })
     .render().asPng();
   writeFileSync(new URL("../dist/" + filename, import.meta.url), png);

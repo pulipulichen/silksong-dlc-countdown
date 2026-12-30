@@ -1,4 +1,4 @@
-# Sea of Sorrow — Silksong DLC Countdown
+# Steelslayer — Silksong DLC Countdown
 
 [English](./README.md) · [繁體中文](./README_zh_tw.md)
 
@@ -34,14 +34,14 @@ The installed app is named **Steelslayer Countdown** (`name`) / **Steelslayer** 
 
 **An internet connection is required.** This project intentionally does **not** register a service worker or use Workbox, offline precaching, or an offline fallback. The browser may still use its ordinary HTTP cache; this is not an offline-first application. The app's manifest is scoped to the GitHub Pages project subpath.
 
-GitHub Actions generates opaque PNG installation icons from `public/favicon.svg`: 192×192 and 512×512 standard icons, a 512×512 maskable Android icon with safe padding, and a 180×180 Apple touch icon. Edit the SVG to update all icons together; `scripts/render-icons.mjs` creates the files in `dist/` during every production build.
+[`src/assets/icon-2027-steelslayer.svg`](./src/assets/icon-2027-steelslayer.svg) is the approved source for the site icon and installation artwork. GitHub Actions uses it to generate the favicon, 192×192 and 512×512 standard icons, a 512×512 maskable Android icon with an opaque background and safe padding, and a 180×180 Apple touch icon. Edit the source SVG to update them together; `scripts/render-icons.mjs` generates the files in `dist/` during each production build.
 
 ## Features
 
 - Single-screen responsive desktop/mobile layout.
 - Live countdown and elapsed-time timers.
 - Browser-language detection and remembered selection: English, Traditional Chinese, Simplified Chinese, Japanese.
-- Original abstract teal-and-gold Canvas particles, glowing arcs, pointer parallax, touch sparks and digit animations.
+- Layered graphite and steel backgrounds, subtle silver dust, three-blade click effects and digit animations.
 - Reduced-motion accessibility support and lower mobile particle counts.
 - Source references, fan-site disclaimer, GitHub link and social preview.
 

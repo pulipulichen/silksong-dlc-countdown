@@ -1,4 +1,4 @@
-/* The ordinary countdown keeps its existing ocean theme and layout. */
+/* Alternate presentation after the countdown target has passed. */
 .watch-layout { display: contents; }
 .overdue-art[hidden],.overdue-since[hidden] { display: none; }
 
@@ -25,9 +25,7 @@ html[data-dlc-overdue="true"] .site-shell::before {
     radial-gradient(ellipse 12% 90% at 95% 105%, rgba(255,163,80,.2), transparent 70%);
 }
 html[data-dlc-overdue="true"] .site-shell::after { border-color: rgba(224,161,124,.18); }
-html[data-dlc-overdue="true"] .sea,
-html[data-dlc-overdue="true"] .horizon,
-html[data-dlc-overdue="true"] .halo { display: none; }
+html[data-dlc-overdue="true"] .steelwork { display: none; }
 html[data-dlc-overdue="true"] .atmosphere--left { bottom: -35%; left: -22%; background: radial-gradient(circle, #f49a5d, transparent 68%); opacity: .26; }
 html[data-dlc-overdue="true"] .atmosphere--right { top: 16%; right: -28%; background: radial-gradient(circle, #bc4a48, transparent 68%); opacity: .22; }
 html[data-dlc-overdue="true"] .vignette { background: radial-gradient(ellipse at 50% 45%, transparent 28%, rgba(14,8,18,.56) 100%); }

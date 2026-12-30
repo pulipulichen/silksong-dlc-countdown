@@ -79,28 +79,28 @@ function setup(settings = {}, initialLocale = "zh-TW") {
   };
 }
 
-test("the official launch is the countdown, overdue, and default release boundary", () => {
-  const page = setup({ date: "2026-12-12", dlcAutoReleaseAt: "2026-12-11T15:00:00Z" });
-  assert.equal(new Script("dlcTarget").runInContext(page.context), Date.parse("2026-12-11T15:00:00Z"));
+test("a configured release can coincide with the unofficial year-end target", () => {
+  const page = setup({ date: "2027-12-31", dlcAutoReleaseAt: "2027-12-31T15:00:00Z", dlcReleasedAt: "2027-12-31T15:00:00Z" });
+  assert.equal(new Script("dlcTarget").runInContext(page.context), Date.parse("2027-12-31T15:00:00Z"));
   assert.equal(page.root.dataset.dlcReleased, "false");
-  assert.equal(page.digit("hours"), "01");
-  assert.equal(page.digit("minutes"), "30");
-  page.advance(5399000);
+  assert.equal(page.digit("days"), "01");
+  assert.equal(page.digit("hours"), "00");
+  page.advance(86399000);
   assert.equal(page.digit("seconds"), "01");
   assert.equal(page.root.dataset.dlcOverdue, "false");
   page.advance(1000);
   assert.equal(page.root.dataset.dlcReleased, "true");
   assert.equal(page.root.dataset.dlcOverdue, "false");
   assert.equal(page.digit("seconds"), "00");
-  assert.equal(page.get("#dlc-release-time").dateTime, "2026-12-11T15:00:00.000Z");
+  assert.equal(page.get("#dlc-release-time").dateTime, "2027-12-31T15:00:00.000Z");
   assert.ok(page.events.includes("silksong-theme-changed"));
   page.advance(1000);
   assert.equal(page.digit("seconds"), "01");
 });
 
 test("overdue preview remains available with automatic release disabled", () => {
-  const page = setup({ date: "2026-12-12" });
-  page.advance(5400000);
+  const page = setup({ date: "2027-12-31" });
+  page.advance(86400000);
   assert.equal(page.root.dataset.dlcOverdue, "true");
   assert.equal(page.root.dataset.dlcReleased, "false");
   assert.equal(page.digit("seconds"), "00");
@@ -109,7 +109,7 @@ test("overdue preview remains available with automatic release disabled", () => 
 });
 
 test("all four languages update overtime copy, image alt, timer label, title, and storage", () => {
-  const page = setup();
+  const page = setup({ date: "2028-01-02" });
   const expectedKeys = Object.keys(texts.en).sort();
   for (const locale of ["en", "zh-TW", "zh-CN", "ja"]) {
     assert.deepEqual(Object.keys(texts[locale]).sort(), expectedKeys);
@@ -125,7 +125,7 @@ test("all four languages update overtime copy, image alt, timer label, title, an
     assert.equal(page.context.document.title, texts[locale].overduePageTitle);
     assert.equal(page.get('[data-status="dlc"]').textContent, texts[locale].overdueStatus);
     assert.equal(page.storage.get("silksong-countdown-locale"), locale);
-    assert.equal(page.digit("days"), "353");
+    assert.equal(page.digit("days"), "01");
   }
 });
 
@@ -140,9 +140,9 @@ test("the released screen takes priority and never displays the clown theme", ()
 });
 
 test("four-digit day counts are preserved rather than truncated", () => {
-  const page = setup({ date: "2030-01-01" });
+  const page = setup({ date: "2031-02-01" });
   assert.equal(page.root.dataset.dlcOverdue, "true");
-  assert.equal(page.digit("days"), "1115");
+  assert.equal(page.digit("days"), "1127");
 });
 
 test("an unset release timestamp stays unset until an actual release time is configured", () => {
@@ -155,25 +155,25 @@ test("an unset release timestamp stays unset until an actual release time is con
 test("release time uses the configured instant and continues counting in preview mode", () => {
   const page = setup({ dlcReleased: true, dlcReleasedAt: "2027-11-30T18:30:00+10:30" });
   assert.equal(page.digit("days"), "00");
-  assert.equal(page.digit("hours"), "05");
-  assert.equal(page.digit("minutes"), "30");
+  assert.equal(page.digit("hours"), "07");
+  assert.equal(page.digit("minutes"), "00");
   assert.equal(page.digit("seconds"), "00");
   assert.equal(page.get("#dlc-release-time").dateTime, "2027-11-30T08:00:00.000Z");
   assert.equal(page.get("#dlc-release-time").hidden, false);
   page.advance(90061000);
   assert.equal(page.digit("days"), "01");
-  assert.equal(page.digit("hours"), "06");
-  assert.equal(page.digit("minutes"), "31");
+  assert.equal(page.digit("hours"), "08");
+  assert.equal(page.digit("minutes"), "01");
   assert.equal(page.digit("seconds"), "01");
 });
 
-test("UTC timestamps with milliseconds match explicit Adelaide offsets", () => {
+test("UTC timestamps with milliseconds represent the same instant", () => {
   const page = setup({ dlcReleased: true, dlcReleasedAt: "2027-11-30T08:00:00.000Z" });
-  assert.equal(page.digit("hours"), "05");
-  assert.equal(page.digit("minutes"), "30");
+  assert.equal(page.digit("hours"), "07");
+  assert.equal(page.digit("minutes"), "00");
 });
 
-test("auto mode uses real time and hides the Cherry Time card after DLC release", () => {
+test("auto mode uses real time after DLC release", () => {
   const page = setup({ mode: "auto", dlcReleased: true, dlcReleasedAt: "2026-10-22T00:00:00Z" });
   assert.equal(page.digit("days"), "01");
   
@@ -228,12 +228,12 @@ test("all four languages keep release copy, metadata, and accessible labels in s
   }
 });
 
-test("the Adelaide boundary follows both summer and winter UTC offsets", () => {
+test("the Japan boundary uses UTC+09:00 in both summer and winter", () => {
   const page = setup();
-  const january = new Script("adelaideMidnight(2027, 1, 1)").runInContext(page.context);
-  const july = new Script("adelaideMidnight(2027, 7, 1)").runInContext(page.context);
-  assert.equal(new Date(january).toISOString(), "2026-12-31T13:30:00.000Z");
-  assert.equal(new Date(july).toISOString(), "2027-06-30T14:30:00.000Z");
+  const january = new Script("countdownZoneMidnight(2027, 1, 1)").runInContext(page.context);
+  const july = new Script("countdownZoneMidnight(2027, 7, 1)").runInContext(page.context);
+  assert.equal(new Date(january).toISOString(), "2026-12-31T15:00:00.000Z");
+  assert.equal(new Date(july).toISOString(), "2027-06-30T15:00:00.000Z");
 });
 
 
