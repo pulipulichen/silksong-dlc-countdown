@@ -88,6 +88,8 @@ function setup(settings = {}, initialLocale = "zh-TW") {
 
 test("the active countdown hides repeated card copy without hiding release information", () => {
   assert.doesNotMatch(html, /class="countdown-date"/);
+  assert.match(html, /data-i18n="dlcKicker"[^>]*>STEELSLAYER ARRIVES IN 2027<\/span>/);
+  assert.doesNotMatch(html, /OFFICIAL LAUNCH TIME ANNOUNCED/);
   const countdown = setup({ date: "2027-12-31" });
   assert.equal(countdown.get(".card-date").hidden, true);
   assert.equal(countdown.get(".card-description").hidden, true);
