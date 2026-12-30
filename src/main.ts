@@ -224,7 +224,7 @@ function applyPresentation(): void {
   const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
   if (description) description.content = isReleased ? copy.releasedIntro : isOverdue ? copy.overdueIntro : copy.intro;
   const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-  if (themeColor) themeColor.content = isReleased ? "#103e47" : isOverdue ? "#241620" : "#121212";
+  if (themeColor) themeColor.content = isReleased ? "#103e47" : "#121212";
 }
 
 function setLocale(next: Locale): void {
@@ -320,9 +320,7 @@ function startAmbient(canvas: HTMLCanvasElement): void {
       } else {
         ctx.arc(p.x + easedX * .1, p.y + easedY * .1, p.radius, 0, Math.PI * 2);
       }
-      const color = isOverdue
-        ? p.spark ? "255,194,115" : "240,122,79"
-        : p.spark ? "196,205,155" : "205,213,216";
+      const color = p.spark ? "196,205,155" : "205,213,216";
       ctx.fillStyle = "rgba(" + color + "," + opacity.toFixed(3) + ")";
       ctx.fill();
       if (!reduceMotion.matches) {

@@ -10,7 +10,6 @@ Maintainer guides for this project. Each topic has an English page and a Traditi
 | --- | --- | --- |
 | Countdown dates and DLC configuration<br>倒數日期與 DLC 設定 | [English](./en_us/configuration.md) | [繁體中文](./zh_tw/configuration.md) |
 | Deployment and local testing<br>部署與本機測試 | [English](./en_us/deploy.md) | [繁體中文](./zh_tw/deploy.md) |
-| Google Play AAB configuration<br>Google Play AAB 設定 | [English](./en_us/google_play.md) | [繁體中文](./zh_tw/google_play.md) |
 | Demo screenshot history<br>Demo 畫面歷史紀錄 | [English](./en_us/demo-history.md) | [繁體中文](./zh_tw/demo-history.md) |
 
 ## What each guide covers / 各指南內容
@@ -34,17 +33,6 @@ Publish with GitHub Actions, or optionally preview the production build and the 
 - [Automatic deployment with GitHub Actions](./en_us/deploy.md#automatic-deployment-with-github-actions) · [使用 GitHub Actions 自動部署](./zh_tw/deploy.md#使用-github-actions-自動部署)
 - [Local production preview with Podman](./en_us/deploy.md#local-production-preview-with-podman) · [使用 Podman 預覽正式建置](./zh_tw/deploy.md#使用-podman-預覽正式建置)
 - [Vite hot reload with Podman](./en_us/deploy.md#vite-hot-reload-with-podman) · [使用 Podman 啟動 Vite 熱更新](./zh_tw/deploy.md#使用-podman-啟動-vite-熱更新)
-
-### Google Play AAB configuration / Google Play AAB 設定
-
-Set up the upload key, build a signed Android App Bundle on GitHub Actions, and check Trusted Web Activity full-screen verification.
-
-設定上傳金鑰、在 GitHub Actions 建置已簽署的 Android App Bundle，並檢查 Trusted Web Activity 全螢幕驗證。
-
-- [One-time upload-key setup](./en_us/google_play.md#one-time-upload-key-setup) · [一次性上傳金鑰設定](./zh_tw/google_play.md#一次性上傳金鑰設定)
-- [Build and upload an AAB](./en_us/google_play.md#build-and-upload-an-aab) · [建置並上傳 AAB](./zh_tw/google_play.md#建置並上傳-aab)
-- [Verify the full-screen TWA](./en_us/google_play.md#verify-the-full-screen-twa) · [驗證全螢幕 TWA](./zh_tw/google_play.md#驗證全螢幕-twa)
-
 
 ### Demo screenshot history / Demo 畫面歷史紀錄
 

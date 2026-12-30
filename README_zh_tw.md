@@ -6,7 +6,7 @@
 
 **[開啟網站](https://pulipulichen.github.io/silksong-dlc-countdown/)**
 
-![舊版悲愴之海倒數畫面](./demo/demo_wait_1211.png)
+![舊版悲慟之海倒數畫面](./demo/demo_wait_1211.png)
 
 這是一個結合鋼鐵主題動畫與多語系的**非官方粉絲倒數網站**，目前倒數等待《空洞騎士：絲綢之歌》免費擴充篇章《Steelslayer》。Team Cherry 已公布這款以鋼鐵殺手 Sharpe 及其刺客小隊為主題的擴充內容將於 **2027 年推出**，但尚未公布確切發售日期。本網站以**日本時間 2028/01/01 00:00**作為年底倒數目標（臺灣時間為 2027/12/31 23:00），這不是官方發售日期。
 
@@ -16,14 +16,14 @@
 - **本站倒數期限：** 2028/01/01 00:00（日本時間；臺灣時間為 2027/12/31 23:00）。
 - **倒數結束後：** 網站會顯示年底目標已到、發售狀態尚未確認，不會自動宣稱擴充內容已經發售。
 
-> 上方圖片與[Demo 畫面歷史紀錄](./docs/zh_tw/demo-history.md)保留舊版《悲愴之海》倒數畫面；圖片是歷史預覽，不代表目前倒數內容。
+> 上方圖片與[Demo 畫面歷史紀錄](./docs/zh_tw/demo-history.md)保留舊版《悲慟之海》倒數畫面；圖片是歷史預覽，不代表目前倒數內容。
 
 ## Steelslayer 官方連結
 
 - [Team Cherry 官方 Steelslayer 預告](https://www.youtube.com/watch?v=CEJm5_Rj8VY)
 - [Team Cherry 官方公告](https://www.teamcherry.com.au/blog/holiday2026)
 
-## 舊版《悲愴之海》預告紀錄
+## 舊版《悲慟之海》預告紀錄
 
 - [首支預告](https://www.youtube.com/watch?v=qDFEeeLy6ws)
 - [發售預告](https://www.youtube.com/watch?v=7hj4g173FhM)
@@ -49,7 +49,6 @@
 
 - [倒數日期與 DLC 設定](./docs/zh_tw/configuration.md)
 - [部署與本機測試](./docs/zh_tw/deploy.md)
-- [Google Play AAB 設定](./docs/zh_tw/google_play.md)
 - [Demo 畫面歷史紀錄](./docs/zh_tw/demo-history.md)
 
 **免責聲明：** 這是非官方粉絲專案，與 Team Cherry 無關。

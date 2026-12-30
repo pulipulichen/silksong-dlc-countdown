@@ -10,11 +10,11 @@
 
 ### 1. 最初的雙倒數：Switch 2 實體版與年底標記
 
-![最初的雙卡倒數畫面，包含通路標示的 Switch 2 實體版日期，以及粉絲選定的悲愴之海年底標記](../../demo/demo_wait_switch_2.png)
+![最初的雙卡倒數畫面，包含通路標示的 Switch 2 實體版日期，以及粉絲選定的悲慟之海年底標記](../../demo/demo_wait_switch_2.png)
 
 檔案：[`demo_wait_switch_2.png`](../../demo/demo_wait_switch_2.png)
 
-最初的雙卡版面同時顯示兩個目標：一是零售通路標示的《空洞騎士：絲綢之歌》Switch 2 實體版日期 **2026/11/27** ；另一個是粉絲選定的《悲愴之海》年底標記 **2026/12/31** 。截圖也明確說明 12 月 31 日不是官方發售日期。至於 DLC 是否會與實體版同日推出，當時僅是粉絲推測。
+最初的雙卡版面同時顯示兩個目標：一是零售通路標示的《空洞騎士：絲綢之歌》Switch 2 實體版日期 **2026/11/27** ；另一個是粉絲選定的《悲慟之海》年底標記 **2026/12/31** 。截圖也明確說明 12 月 31 日不是官方發售日期。至於 DLC 是否會與實體版同日推出，當時僅是粉絲推測。
 
 ### 2. 先前日期結束後的年底單卡倒數
 
@@ -26,37 +26,53 @@
 
 ### 3. Cherry Time 發表會倒數
 
-![Cherry Time 發表會倒數，以及悲愴之海年底標記](../../demo/demo_wait_cheery_time.png)
+![Cherry Time 發表會倒數，以及悲慟之海年底標記](../../demo/demo_wait_cheery_time.png)
 
 檔案：[`demo_wait_cheery_time.png`](../../demo/demo_wait_cheery_time.png)
 
 Team Cherry 公布 **Cherry Time** 後，網站新增發表會倒數： **2026/11/27 23:00（臺灣時間 UTC+8）** ，相當於 **阿德雷德時間 11/28 01:30** 。第二張卡片仍保留粉絲選定的 12 月 31 日年底標記。畫面也特別說明 Cherry Time 是一場特別發表會，並非已確認的 DLC 開放時間。
 
-### 4. 官方公布 12 月 11 日後的《悲愴之海》倒數
+### 4. 官方公布 12 月 11 日後的《悲慟之海》倒數
 
 ![官方公布 2026 年 12 月 11 日發售日期後的單卡倒數畫面](../../demo/demo_wait_1211.png)
 
 檔案：[`demo_wait_1211.png`](../../demo/demo_wait_1211.png)
 
-Team Cherry 公布《悲愴之海》將於 **2026/12/11** 推出後，網站當時改為單卡倒數。由於官方沒有公布具體開放時間，當時的倒數會完整涵蓋 12 月 11 日，並於 **阿德雷德時間 12 月 12 日 00:00** 結束。這只是倒數期間的結束界線，不代表 DLC 一定在午夜開放。圖片也加入了首支預告與發售預告的連結。
+Team Cherry 公布《悲慟之海》將於 **2026/12/11** 推出後，網站當時改為單卡倒數。由於官方沒有公布具體開放時間，當時的倒數會完整涵蓋 12 月 11 日，並於 **阿德雷德時間 12 月 12 日 00:00** 結束。這只是倒數期間的結束界線，不代表 DLC 一定在午夜開放。圖片也加入了首支預告與發售預告的連結。
+
+### 5. Steelslayer 的 2027 年底倒數
+
+![Steelslayer 2027 年底倒數畫面](../../demo/demo_dlc_2027_end.png)
+
+檔案：[`demo_dlc_2027_end.png`](../../demo/demo_dlc_2027_end.png)
+
+網站以 **2028/01/01 00:00（日本時間）** 作為 2027 年底的粉絲自訂倒數目標，對應臺灣時間 **2027/12/31 23:00**。這是網站設定的期限，不是官方公布的發售時間。
 
 ## 模擬狀態預覽
 
-### 5. 已經逾期，但 DLC 尚未發售
+### 6. 已經逾期，但《悲慟之海》DLC 尚未標記為已發售
 
-![模擬 2026 年發售窗口結束、悲愴之海仍未標記為已發售的逾期畫面](../../demo/demo_dlc_not_released_yet.png)
+![模擬 2026 年發售窗口結束、悲慟之海仍未標記為已發售的逾期畫面](../../demo/demo_dlc_sorrow_of_sea_not_released_yet.png)
 
-檔案：[`demo_dlc_not_released_yet.png`](../../demo/demo_dlc_not_released_yet.png)
+檔案：[`demo_dlc_sorrow_of_sea_not_released_yet.png`](../../demo/demo_dlc_sorrow_of_sea_not_released_yet.png)
 
 這張圖展示一種模擬情境：Team Cherry 原先公布的 2026 年發售窗口已經結束，但維護者仍未將 DLC 標記為已發售。畫面使用戴著彩虹假髮、紅鼻子的原創面具插畫，並顯示逾期經過時間。這是狀態預覽，不代表 DLC 實際發售狀況。
 
-### 6. DLC 正式發售慶祝畫面
+### 7. 《悲慟之海》DLC 正式發售慶祝畫面
 
-![以氣球與彩帶呈現的悲愴之海 DLC 發售慶祝畫面預覽](../../demo/demo_dlc_released.png)
+![以氣球與彩帶呈現的悲慟之海 DLC 發售慶祝畫面預覽](../../demo/demo_dlc_2026_sorrow_of_sea_released.png)
 
-檔案：[`demo_dlc_released.png`](../../demo/demo_dlc_released.png)
+檔案：[`demo_dlc_2026_sorrow_of_sea_released.png`](../../demo/demo_dlc_2026_sorrow_of_sea_released.png)
 
 這張圖展示維護者將 DLC 標記為已發售後的慶祝畫面，包含氣球、彩帶、紙花、發售後經過時間，以及可選擇顯示的公告連結。圖中顯示的 **2027/10/01 00:00（Australia/Adelaide）** 只是預覽用的模擬時間，不是官方發售時間。
+
+### 8. Steelslayer 年底倒數結束，發售狀態未確認
+
+![模擬 2028 年 Steelslayer 年底倒數結束後、發售狀態未確認的銀灰三刃畫面](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
+
+檔案：[`demo_dlc_2028_steelslayer_countdown_ended.png`](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
+
+這是以 **2028/01/02 日本時間**模擬的預覽。倒數到達網站自訂的 2028/01/01 00:00 期限後，畫面以銀灰色及三刃標誌顯示經過時間，並標明發售狀態未確認；倒數結束不代表 DLC 已發售。
 
 ## 圖片保存原則
 
@@ -66,4 +82,4 @@ Team Cherry 公布《悲愴之海》將於 **2026/12/11** 推出後，網站當�
 
 ## 正式發售時間更新（2026/12/11）
 
-Team Cherry 公布正式開放時間為 15:00 UTC（臺灣 12/11 23:00、阿德雷德 12/12 01:30）。網站已改用該時間；上述圖片保留為歷史紀錄。
+Team Cherry 公布正式開放時間為 15:00 UTC（臺灣 12/11 23:00、阿德雷德 12/12 01:30）。當時的《悲慟之海》倒數曾改用該時間；上述圖片保留為歷史紀錄。

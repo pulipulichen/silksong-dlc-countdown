@@ -151,7 +151,7 @@ test("all four languages update overtime copy, image alt, timer label, title, an
   }
 });
 
-test("the released screen takes priority and never displays the clown theme", () => {
+test("the released screen takes priority and hides the post-target artwork", () => {
   const page = setup({ dlcReleased: true, dlcReleasedAt: "2027-11-30T00:00:00+10:30" });
   assert.equal(page.root.dataset.dlcOverdue, "false");
   assert.equal(page.get(".overdue-art").hidden, true);

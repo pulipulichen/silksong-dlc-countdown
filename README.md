@@ -49,7 +49,6 @@ The installed app is named **Steelslayer Countdown** (`name`) / **Steelslayer** 
 
 - [Countdown dates and DLC configuration](./docs/en_us/configuration.md)
 - [Deployment and local testing](./docs/en_us/deploy.md)
-- [Google Play AAB configuration](./docs/en_us/google_play.md)
 - [Demo screenshot history](./docs/en_us/demo-history.md)
 
 **Disclaimer:** This is an unofficial fan project, unaffiliated with Team Cherry.

@@ -38,4 +38,4 @@ podman run --rm -p 8080:80 silksong-dlc-countdown
 
 本專案沒有獨立的 `npm test` 指令；部署使用的 `npm run build` 會執行 TypeScript 檢查與正式建置。
 
-原始碼中的日期與 DLC 狀態設定請參閱[倒數日期與 DLC 設定](./configuration.md)。Android App Bundle 請參閱 [Google Play AAB 設定](./google_play.md)。
+原始碼中的日期與 DLC 狀態設定請參閱[倒數日期與 DLC 設定](./configuration.md)。

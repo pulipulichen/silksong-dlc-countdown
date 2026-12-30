@@ -38,4 +38,4 @@ Podman is required. The script builds the development image and mounts the sourc
 
 The project does not define a separate `npm test` script; `npm run build` runs the TypeScript check and production build used by deployment.
 
-For source-level date and DLC settings, see [Countdown dates and DLC configuration](./configuration.md). For Android App Bundles, see [Google Play AAB configuration](./google_play.md).
+For source-level date and DLC settings, see [Countdown dates and DLC configuration](./configuration.md).

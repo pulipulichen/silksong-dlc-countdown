@@ -40,23 +40,39 @@ File: [`demo_wait_1211.png`](../../demo/demo_wait_1211.png)
 
 This was the updated countdown after Team Cherry announced **December 11, 2026** as the Sea of Sorrow release date. Because the exact launch time was not announced, the countdown covers the full December 11 calendar day and ends at **00:00 on December 12 in Australia/Adelaide**. That boundary is the end of the countdown window, not a claim that the DLC launches at midnight. The image also includes links to the original teaser and launch trailer.
 
+### 5. Steelslayer's end-of-2027 countdown
+
+![Steelslayer countdown to the end of 2027](../../demo/demo_dlc_2027_end.png)
+
+File: [`demo_dlc_2027_end.png`](../../demo/demo_dlc_2027_end.png)
+
+The fan-selected target is **January 1, 2028, 00:00 Japan time** (**December 31, 2027, 23:00 Taiwan time**). It is the site's year-end marker, not an officially announced release time.
+
 ## Simulated state previews
 
-### 5. Overdue, but the DLC is not yet released
+### 6. Sea of Sorrow overdue, but not marked as released
 
-![Simulated overdue screen showing that 2026 has ended while Sea of Sorrow is still marked as unreleased](../../demo/demo_dlc_not_released_yet.png)
+![Simulated overdue screen showing that 2026 has ended while Sea of Sorrow is still marked as unreleased](../../demo/demo_dlc_sorrow_of_sea_not_released_yet.png)
 
-File: [`demo_dlc_not_released_yet.png`](../../demo/demo_dlc_not_released_yet.png)
+File: [`demo_dlc_sorrow_of_sea_not_released_yet.png`](../../demo/demo_dlc_sorrow_of_sea_not_released_yet.png)
 
 This preview demonstrates the overdue state for a scenario in which the announced 2026 release window has ended but the DLC has not been marked as released. It features the original theatrical mask illustration with a rainbow wig and red nose, plus an elapsed-time counter. It is a simulated state preview, not a statement about the DLC's actual availability.
 
-### 6. DLC release celebration
+### 7. Sea of Sorrow DLC release celebration
 
-![Simulated Sea of Sorrow release celebration screen with balloons and confetti](../../demo/demo_dlc_released.png)
+![Simulated Sea of Sorrow release celebration screen with balloons and confetti](../../demo/demo_dlc_2026_sorrow_of_sea_released.png)
 
-File: [`demo_dlc_released.png`](../../demo/demo_dlc_released.png)
+File: [`demo_dlc_2026_sorrow_of_sea_released.png`](../../demo/demo_dlc_2026_sorrow_of_sea_released.png)
 
 This preview demonstrates the release celebration shown after a maintainer marks the DLC as released. It includes balloons, ribbons, confetti, an elapsed-since-release timer, and an optional announcement link. The displayed **October 1, 2027, 00:00 (Australia/Adelaide)** timestamp is sample preview data, not an official release timestamp.
+
+### 8. Steelslayer countdown ended, release status unconfirmed
+
+![Simulated silver and three-blade Steelslayer screen after the year-end target, with release status unconfirmed](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
+
+File: [`demo_dlc_2028_steelslayer_countdown_ended.png`](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
+
+This preview simulates **January 2, 2028 in Japan**. After the site's January 1, 00:00 target, the silver, three-blade screen counts elapsed time and labels the release status as unconfirmed. The end of the countdown does not mean that the DLC has been released.
 
 ## Screenshot conventions
 
@@ -66,4 +82,4 @@ This preview demonstrates the release celebration shown after a maintainer marks
 
 ## Official launch-time update (December 11, 2026)
 
-Team Cherry announced 15:00 UTC (December 11, 23:00 Taipei; December 12, 01:30 Adelaide). The live site now uses this instant; the screenshots above remain historical records.
+Team Cherry announced 15:00 UTC (December 11, 23:00 Taipei; December 12, 01:30 Adelaide). The earlier Sea of Sorrow countdown used this instant; the screenshots above remain historical records.
