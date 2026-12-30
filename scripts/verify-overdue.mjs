@@ -43,6 +43,12 @@ function setup(settings = {}, initialLocale = "zh-TW") {
     const overdueKey = /data-i18n-overdue="([^"]+)"/.exec(tag)?.[1];
     return element({ i18n: key, i18nOverdue: overdueKey });
   });
+  const releaseOnly = Array.from(html.matchAll(/<[^>]*\bdata-release-only\b[^>]*>/g), ([tag]) => {
+    if (tag.includes('class="card-date"')) return get(".card-date");
+    if (tag.includes('class="card-description"')) return get(".card-description");
+    if (tag.includes("data-announcement-link")) return get('[data-card="dlc"] [data-announcement-link]');
+    return element();
+  });
   const alt = element({ i18nAlt: "overdueArtAlt" });
   const events = [];
   const storage = new Map();
@@ -60,6 +66,7 @@ function setup(settings = {}, initialLocale = "zh-TW") {
       querySelectorAll(selector) {
         if (selector === "[data-i18n]") return bindings;
         if (selector === "[data-i18n-alt]") return [alt];
+        if (selector === "[data-release-only]") return releaseOnly;
         return [];
       },
     },
@@ -78,6 +85,21 @@ function setup(settings = {}, initialLocale = "zh-TW") {
     setLocale(locale) { get("#locale").value = locale; get("#locale").listeners.change(); },
   };
 }
+
+test("the active countdown hides repeated card copy without hiding release information", () => {
+  assert.doesNotMatch(html, /class="countdown-date"/);
+  const countdown = setup({ date: "2027-12-31" });
+  assert.equal(countdown.get(".card-date").hidden, true);
+  assert.equal(countdown.get(".card-description").hidden, true);
+  assert.equal(countdown.get('[data-status="dlc"]').hidden, true);
+  countdown.advance(86400000);
+  assert.equal(countdown.get('[data-status="dlc"]').hidden, false);
+
+  const released = setup({ dlcReleased: true });
+  assert.equal(released.get(".card-date").hidden, false);
+  assert.equal(released.get(".card-description").hidden, false);
+  assert.equal(released.get('[data-status="dlc"]').hidden, false);
+});
 
 test("a configured release can coincide with the unofficial year-end target", () => {
   const page = setup({ date: "2027-12-31", dlcAutoReleaseAt: "2027-12-31T15:00:00Z", dlcReleasedAt: "2027-12-31T15:00:00Z" });

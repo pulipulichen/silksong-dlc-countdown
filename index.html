@@ -34,14 +34,13 @@
     gtag('config', 'G-Z2GG4RBN60');
   </script>
 <style>
-.share-wrap{position:relative;justify-self:center;grid-column:2;grid-row:1}
+.share-wrap{position:relative;flex:0 0 auto}
 .share-button{cursor:pointer;border:1px solid rgba(197,206,210,.48);border-radius:7px;padding:7px 14px;background:rgba(28,31,34,.96);color:#e1e5e2;font:inherit;font-weight:700;white-space:nowrap}
 .share-button:hover,.share-button:focus-visible{background:#3b4244;outline-color:#e1e5e2}
 .share-menu{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);min-width:155px;max-width:calc(100vw - 24px);padding:6px;background:#202426;border:1px solid #7c878b;border-radius:9px;box-shadow:0 12px 35px #0009;z-index:30}
 .share-menu[hidden]{display:none}
 .share-menu button{display:block;width:100%;padding:10px 12px;border:0;border-radius:5px;text-align:left;background:transparent;color:#e5e9e7;cursor:pointer;font:inherit;white-space:nowrap}
 .share-menu button:hover,.share-menu button:focus-visible{background:#444b4d}
-@media(max-width:800px){.share-wrap{grid-column:1/-1;grid-row:3;margin:6px auto}.footer p{grid-row:2}}
 </style></head>
 <body>
 <div id="app" class="site-shell">
@@ -118,20 +117,20 @@
             <span class="card-kicker" data-i18n="dlcKicker" data-i18n-overdue="overdueKicker">OFFICIAL LAUNCH TIME ANNOUNCED</span>
             <span class="release-badge" data-release-only data-i18n="releasedBadge" hidden>OUT NOW</span>
           </div>
-          <h2 id="dlc-title"><span data-i18n="dlcTitle" data-i18n-overdue="overdueTitle">Steelslayer — 2027 Year-End Countdown</span><span class="countdown-date" data-countdown-only>: <time datetime="2028-01-01T00:00:00+09:00">2028/01/01</time></span></h2>
-          <p class="card-date" id="dlc-date-note">
+          <h2 id="dlc-title"><span data-i18n="dlcTitle" data-i18n-overdue="overdueTitle">Steelslayer — 2027 Year-End Countdown</span></h2>
+          <p class="card-date" id="dlc-date-note" data-release-only hidden>
             <span data-i18n="dlcDateNote" data-i18n-overdue="overdueDateNote">Target: January 1, 2028, 00:00 Japan time · Not an official release date</span>
             <time id="dlc-release-time" class="release-time" hidden></time>
           </p>
-          <p class="status" data-status="dlc">TIME UNTIL LAUNCH</p>
-          <div class="timer" data-timer="dlc" role="group" aria-describedby="dlc-date-note" aria-label="Countdown to January 1, 2028, 00:00 Japan time">
+          <p class="status" data-status="dlc" hidden>TIME UNTIL LAUNCH</p>
+          <div class="timer" data-timer="dlc" role="group" aria-label="Countdown to January 1, 2028, 00:00 Japan time">
             <div class="unit"><span data-unit="days" class="digit">00</span><span class="unit-label" data-i18n="days">DAYS</span></div><b>:</b>
             <div class="unit"><span data-unit="hours" class="digit">00</span><span class="unit-label" data-i18n="hours">HOURS</span></div><b>:</b>
             <div class="unit"><span data-unit="minutes" class="digit">00</span><span class="unit-label" data-i18n="minutes">MINS</span></div><b>:</b>
             <div class="unit"><span data-unit="seconds" class="digit">00</span><span class="unit-label" data-i18n="seconds">SECS</span></div>
           </div>
           <p class="overdue-since" data-i18n="overdueSince" hidden>Since January 1, 2028, 00:00 · Japan time</p>
-          <p class="card-description" data-i18n="dlcDescription" data-i18n-overdue="overdueDescription">Team Cherry says Steelslayer, a free expansion featuring Steel Assassin Sharpe and his squad, will arrive in 2027. Since no exact date has been announced, this site counts down to the final second of the year.</p>
+          <p class="card-description" data-release-only data-i18n="dlcDescription" data-i18n-overdue="overdueDescription" hidden>Team Cherry says Steelslayer, a free expansion featuring Steel Assassin Sharpe and his squad, will arrive in 2027. Since no exact date has been announced, this site counts down to the final second of the year.</p>
           <div class="reference-links">
             <a class="reference" href="https://www.youtube.com/watch?v=CEJm5_Rj8VY" target="_blank" rel="noopener noreferrer" data-i18n="teaser">WATCH THE STEELSLAYER TEASER ↗</a>
             <a class="reference" href="https://www.teamcherry.com.au/blog/holiday2026" target="_blank" rel="noopener noreferrer" data-countdown-only data-i18n="officialAnnouncement">READ TEAM CHERRY’S ANNOUNCEMENT ↗</a>
@@ -144,21 +143,23 @@
 
     <footer class="footer">
       <div class="timezone"><i></i><span data-i18n="timeLabel" data-i18n-overdue="overdueTimeLabel">TIMED TO</span><strong>JAPAN / TOKYO</strong><time id="tokyo-clock">--:--:--</time></div>
-      <p data-i18n="disclaimer">Unofficial fan project · Not affiliated with or endorsed by Team Cherry · Dates may change.</p>
-      <div class="share-wrap">
-        <button id="share-button" class="share-button" type="button" aria-haspopup="true" aria-expanded="false">↗ <span id="share-label">Share</span></button>
-        <div id="share-menu" class="share-menu" hidden role="group" aria-label="Share">
-          <button type="button" data-share="facebook">Facebook</button>
-          <button type="button" data-share="threads">Threads</button>
-          <button type="button" data-share="x">X</button>
-          <button type="button" data-share="line">LINE</button>
-          <button type="button" data-share="copy" id="share-copy">Copy link</button>
+      <div class="footer-actions">
+        <div class="share-wrap">
+          <button id="share-button" class="share-button" type="button" aria-haspopup="true" aria-expanded="false">↗ <span id="share-label">Share</span></button>
+          <div id="share-menu" class="share-menu" hidden role="group" aria-label="Share">
+            <button type="button" data-share="facebook">Facebook</button>
+            <button type="button" data-share="threads">Threads</button>
+            <button type="button" data-share="x">X</button>
+            <button type="button" data-share="line">LINE</button>
+            <button type="button" data-share="copy" id="share-copy">Copy link</button>
+          </div>
+        </div>
+        <div class="footer-credit">
+          <span class="fan-signature" data-i18n="fanSignature">Fan: Pulipuli Chen</span>
+          <a href="https://github.com/pulipulichen/silksong-dlc-countdown" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
         </div>
       </div>
-      <div class="footer-credit">
-        <span class="fan-signature" data-i18n="fanSignature">Fan: Pulipuli Chen</span>
-        <a href="https://github.com/pulipulichen/silksong-dlc-countdown" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
-      </div>
+      <p class="footer-disclaimer" data-i18n="disclaimer">Unofficial fan project · Not affiliated with or endorsed by Team Cherry · Dates may change.</p>
     </footer>
   </div>
 </div>

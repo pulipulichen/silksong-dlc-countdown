@@ -78,7 +78,6 @@ html[data-dlc-overdue="true"] .card-light { background: radial-gradient(circle, 
 html[data-dlc-overdue="true"] .card-kicker { font-size: 10px; line-height: 1.6; letter-spacing: .12em; color: #e1a082; }
 html[data-dlc-overdue="true"] .card-kicker::before { background: #ef7858; box-shadow: 0 0 10px rgba(239,120,88,.4); }
 html[data-dlc-overdue="true"] .card h2 { margin: 16px 0 6px; color: #f5e4d2; font-size: clamp(21px,2vw,29px); line-height: 1.45; }
-html[data-dlc-overdue="true"] .countdown-date { display: none; }
 html[data-dlc-overdue="true"] .card-date { color: #c3a09a; font-size: 11px; line-height: 1.6; }
 html[data-dlc-overdue="true"] .status { justify-content: flex-start; margin-top: 14px; color: #efb794; font-size: clamp(11px,.9vw,13px); line-height: 1.8; letter-spacing: .04em; text-align: start; }
 html[data-dlc-overdue="true"] .status::before,

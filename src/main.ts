@@ -167,7 +167,10 @@ function update(): void {
     if (card) card.dataset.expired = String(expired);
     const status = document.querySelector<HTMLElement>('[data-status="dlc"]');
     const label = released ? copy.releasedStatus : isOverdue ? copy.overdueStatus : expired ? copy.dlcAfter : copy.before;
-    if (status && status.textContent !== label) status.textContent = label;
+    if (status) {
+      status.hidden = !released && !isOverdue;
+      if (status.textContent !== label) status.textContent = label;
+    }
   }
 
   const clock = document.querySelector<HTMLElement>("#tokyo-clock");

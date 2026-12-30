@@ -9,3 +9,5 @@
 - Replace the ocean backdrop and click ripples with layered steel, restrained silver dust, and three-blade click effects; respect reduced-motion preferences.
 - Use the approved Steelslayer SVG for the site and all generated PWA icons, including a safe-zone maskable icon.
 - Rename the install prompt to Silksong DLC Countdown in all supported languages.
+- Align the footer's time zone, combined share and credit actions, and disclaimer in three zones; stack them cleanly on narrow screens.
+- Remove repeated date, status, and explanatory text from the active countdown card while retaining the timer and source links.
