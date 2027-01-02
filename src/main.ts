@@ -191,6 +191,9 @@ function applyPresentation(): void {
   document.querySelectorAll<HTMLElement>("[data-countdown-only]").forEach((element) => {
     element.hidden = isReleased;
   });
+  document.querySelectorAll<HTMLElement>("[data-overdue-only]").forEach((element) => {
+    element.hidden = !isOverdue;
+  });
   if (releaseTime) {
     releaseTime.hidden = !isReleased || releasedAt === null;
     if (releasedAt !== null) releaseTime.dateTime = new Date(releasedAt).toISOString();

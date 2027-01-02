@@ -48,9 +48,23 @@ File: [`demo_dlc_2027_end.png`](../../demo/demo_dlc_2027_end.png)
 
 The fan-selected target is **January 1, 2028, 00:00 Japan time** (**December 31, 2027, 23:00 Taiwan time**). It is the site's year-end marker, not an officially announced release time.
 
+### 6. Steelslayer year-end countdown and custom cursor
+
+![Steelslayer year-end countdown with the installation prompt in the lower-right corner](../../demo/demo_wait_2027_end.png)
+
+File: [`demo_wait_2027_end.png`](../../demo/demo_wait_2027_end.png)
+
+This screenshot shows the single-card countdown to **January 1, 2028, at 00:00 Japan time**. The browser's PWA installation prompt is also visible in the lower-right corner; it is an installation invitation, not a DLC release announcement.
+
+![Animated three-blade cursor on the Steelslayer page](../../demo/demo_dlc_2027_end_cursor.gif)
+
+File: [`demo_dlc_2027_end_cursor.gif`](../../demo/demo_dlc_2027_end_cursor.gif)
+
+This GIF records the custom three-blade cursor effect while interacting with the page, complementing the static countdown screenshot.
+
 ## Simulated state previews
 
-### 6. Sea of Sorrow overdue, but not marked as released
+### 7. Sea of Sorrow overdue, but not marked as released
 
 ![Simulated overdue screen showing that 2026 has ended while Sea of Sorrow is still marked as unreleased](../../demo/demo_dlc_sorrow_of_sea_not_released_yet.png)
 
@@ -58,7 +72,7 @@ File: [`demo_dlc_sorrow_of_sea_not_released_yet.png`](../../demo/demo_dlc_sorrow
 
 This preview demonstrates the overdue state for a scenario in which the announced 2026 release window has ended but the DLC has not been marked as released. It features the original theatrical mask illustration with a rainbow wig and red nose, plus an elapsed-time counter. It is a simulated state preview, not a statement about the DLC's actual availability.
 
-### 7. Sea of Sorrow DLC release celebration
+### 8. Sea of Sorrow DLC release celebration
 
 ![Simulated Sea of Sorrow release celebration screen with balloons and confetti](../../demo/demo_dlc_2026_sorrow_of_sea_released.png)
 
@@ -66,13 +80,13 @@ File: [`demo_dlc_2026_sorrow_of_sea_released.png`](../../demo/demo_dlc_2026_sorr
 
 This preview demonstrates the release celebration shown after a maintainer marks the DLC as released. It includes balloons, ribbons, confetti, an elapsed-since-release timer, and an optional announcement link. The displayed **October 1, 2027, 00:00 (Australia/Adelaide)** timestamp is sample preview data, not an official release timestamp.
 
-### 8. Steelslayer countdown ended, release status unconfirmed
+### 9. Earlier silver, three-blade Steelslayer countdown-end preview
 
 ![Simulated silver and three-blade Steelslayer screen after the year-end target, with release status unconfirmed](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
 
 File: [`demo_dlc_2028_steelslayer_countdown_ended.png`](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
 
-This preview simulates **January 2, 2028 in Japan**. After the site's January 1, 00:00 target, the silver, three-blade screen counts elapsed time and labels the release status as unconfirmed. The end of the countdown does not mean that the DLC has been released.
+This early preview simulates **January 2, 2028 in Japan**. After the site's January 1, 00:00 target, the silver screen with the three-blade emblem counts elapsed time and labels the release status as unconfirmed. This image is kept as an older design record; the overdue screen has since returned to the rainbow-wig and red-nose mask style. The end of the countdown does not mean that the DLC has been released.
 
 ## Screenshot conventions
 
