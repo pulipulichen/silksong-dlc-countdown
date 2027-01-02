@@ -88,6 +88,14 @@ File: [`demo_dlc_2028_steelslayer_countdown_ended.png`](../../demo/demo_dlc_2028
 
 This early preview simulates **January 2, 2028 in Japan**. After the site's January 1, 00:00 target, the silver screen with the three-blade emblem counts elapsed time and labels the release status as unconfirmed. This image is kept as an older design record; the overdue screen has since returned to the rainbow-wig and red-nose mask style. The end of the countdown does not mean that the DLC has been released.
 
+### 10. Simulated overdue screen while Steelslayer remains unreleased
+
+![Simulated overdue screen for Steelslayer, retaining the rainbow wig and red-nose clown-mask style](../../demo/demo_dlc_steelslayer_not_released_yet.png)
+
+File: [`demo_dlc_steelslayer_not_released_yet.png`](../../demo/demo_dlc_steelslayer_not_released_yet.png)
+
+This simulated image shows the Steelslayer countdown after its target has passed while the DLC remains marked as unreleased. It keeps the rainbow wig and red-nose clown-mask style, with wording updated for Steelslayer. The elapsed time and unreleased status are simulated; they do not represent the DLC's actual release status or an officially announced release time.
+
 ## Screenshot conventions
 
 - Files in `demo/` are retained as visual records; do not delete or overwrite an older screenshot just because the live design changes.
