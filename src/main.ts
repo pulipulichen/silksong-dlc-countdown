@@ -106,7 +106,6 @@ const releasedTextKeys: Partial<Record<TextKey, TextKey>> = {
   dlcKicker: "releasedKicker",
   dlcTitle: "releasedTitle",
   dlcDateNote: releasedAt === null ? "releasedDateUnknown" : "releasedDateNote",
-  dlcDescription: "releasedDescription",
   timeLabel: "releasedTimeLabel",
   disclaimer: "releasedDisclaimer",
 };
@@ -190,9 +189,6 @@ function applyPresentation(): void {
   });
   document.querySelectorAll<HTMLElement>("[data-countdown-only]").forEach((element) => {
     element.hidden = isReleased;
-  });
-  document.querySelectorAll<HTMLElement>("[data-overdue-only]").forEach((element) => {
-    element.hidden = !isOverdue;
   });
   if (releaseTime) {
     releaseTime.hidden = !isReleased || releasedAt === null;
