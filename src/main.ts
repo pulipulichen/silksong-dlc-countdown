@@ -27,8 +27,8 @@ const simulationSettings: SimulationSettings = {
   mode: "auto", // Use "custom" to preview the date below.
   date: "2028-12-01", // Custom start date in YYYY-MM-DD format, at Japan midnight.
   dlcReleased: false, // Manually preview the release screen or mark a confirmed actual release.
-  dlcAutoReleaseAt: "", // No exact release date has been announced; do not auto-mark the expansion as released.
-  dlcReleasedAt: "", // The actual release instant is not known yet.
+  dlcAutoReleaseAt: "", // No exact release date has been announced; do not auto-mark the expansion as released. Example: "2027-12-11T00:00:00+09:00"
+  dlcReleasedAt: "", // The actual release instant is not known yet. Exmaple: "2027-12-11T00:00:00+09:00"
   dlcAnnouncementUrl: "https://www.teamcherry.com.au/blog/holiday2026", // Official Steelslayer announcement.
 };
 
