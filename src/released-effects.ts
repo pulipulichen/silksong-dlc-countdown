@@ -2,7 +2,7 @@ export function startReleaseCelebration(): void {
   const container = document.querySelector<HTMLElement>(".celebration-confetti");
   if (!container || document.documentElement.dataset.dlcReleased !== "true") return;
 
-  const colors = ["#f6d296", "#a8ead8", "#edb29e", "#fff0c9"];
+  const colors = ["#c8cfcc", "#a7b1a8", "#a4ad8d", "#e0e5e2"];
   const count = window.innerWidth < 700 ? 14 : 24;
   const fragment = document.createDocumentFragment();
   for (let index = 0; index < count; index++) {
