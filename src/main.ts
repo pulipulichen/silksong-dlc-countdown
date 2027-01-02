@@ -25,7 +25,7 @@ type SimulationMode = "auto" | "custom";
 const countdownTargetAt = "2028-01-01T00:00:00+09:00"; // Site-chosen end-of-2027 target at Japan midnight; not an official release date.
 const simulationSettings: SimulationSettings = {
   mode: "auto", // Use "custom" to preview the date below.
-  date: "2027-12-01", // Custom start date in YYYY-MM-DD format, at Japan midnight.
+  date: "2028-12-01", // Custom start date in YYYY-MM-DD format, at Japan midnight.
   dlcReleased: false, // Manually preview the release screen or mark a confirmed actual release.
   dlcAutoReleaseAt: "", // No exact release date has been announced; do not auto-mark the expansion as released.
   dlcReleasedAt: "", // The actual release instant is not known yet.
