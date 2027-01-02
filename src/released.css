@@ -64,6 +64,7 @@ html[data-dlc-released="true"] .reference {
   overflow-wrap: anywhere; transition: background-color .2s, box-shadow .2s;
 }
 html[data-dlc-released="true"] .reference:is(:hover, :focus-visible) { color: #171b1a; border-color: #dce2d4; background-color: #cfd7c5; box-shadow: 0 5px 28px #b5c3a520; }
+html[data-dlc-released="true"] .reference[hidden] { display: none; }
 html[data-dlc-released="true"] .timezone strong { display: none; }
 html[data-dlc-released="true"] .footer::before { border-color: #c0c9c533; background: linear-gradient(180deg, #161a1bcc, #0d1011f2); }
 
