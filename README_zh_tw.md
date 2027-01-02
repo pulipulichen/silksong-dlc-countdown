@@ -6,7 +6,7 @@
 
 **[開啟網站](https://pulipulichen.github.io/silksong-dlc-countdown/)**
 
-![目前的 Steelslayer 2027 年底倒數畫面](./demo/demo_wait_2027_end.png)
+![目前的 Steelslayer 2027 年底倒數畫面](./demo/demo_2027_end_wait_steelslayer.png)
 
 這是一個結合鋼鐵主題動畫與多語系的**非官方粉絲倒數網站**，目前倒數等待《空洞騎士：絲綢之歌》免費擴充篇章《Steelslayer》。Team Cherry 已公布這款以鋼鐵殺手 Sharpe 及其刺客小隊為主題的擴充內容將於 **2027 年推出**，但尚未公布確切發售日期。本網站以**日本時間 2028/01/01 00:00**作為年底倒數目標（臺灣時間為 2027/12/31 23:00），這不是官方發售日期。
 

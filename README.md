@@ -6,7 +6,7 @@
 
 **[Open the live website](https://pulipulichen.github.io/silksong-dlc-countdown/)**
 
-![Current Steelslayer countdown to the end of 2027](./demo/demo_wait_2027_end.png)
+![Current Steelslayer countdown to the end of 2027](./demo/demo_2027_end_wait_steelslayer.png)
 
 An animated, multilingual **unofficial fan countdown** for *Hollow Knight: Silksong — Steelslayer*. Team Cherry announced that the free expansion featuring Steel Assassin Sharpe and his squad is coming in 2027, but has not announced an exact release date. The site uses **January 1, 2028 at 00:00 Japan time** as an unofficial year-end target (December 31, 2027 at 23:00 in Taiwan).
 
