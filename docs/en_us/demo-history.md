@@ -80,13 +80,13 @@ File: [`demo_dlc_2026_sorrow_of_sea_released.png`](../../demo/demo_dlc_2026_sorr
 
 This preview demonstrates the release celebration shown after a maintainer marks the DLC as released. It includes balloons, ribbons, confetti, an elapsed-since-release timer, and an optional announcement link. The displayed **October 1, 2027, 00:00 (Australia/Adelaide)** timestamp is sample preview data, not an official release timestamp.
 
-### 9. Earlier silver, three-blade Steelslayer countdown-end preview
+### 9. Steelslayer release celebration preview
 
-![Simulated silver and three-blade Steelslayer screen after the year-end target, with release status unconfirmed](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
+![Simulated Steelslayer release celebration screen with balloons and confetti](../../demo/demo_dlc_2027_steelslayer_released.png)
 
-File: [`demo_dlc_2028_steelslayer_countdown_ended.png`](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
+File: [`demo_dlc_2027_steelslayer_released.png`](../../demo/demo_dlc_2027_steelslayer_released.png)
 
-This early preview simulates **January 2, 2028 in Japan**. After the site's January 1, 00:00 target, the silver screen with the three-blade emblem counts elapsed time and labels the release status as unconfirmed. This image is kept as an older design record; the overdue screen has since returned to the rainbow-wig and red-nose mask style. The end of the countdown does not mean that the DLC has been released.
+This preview demonstrates the release celebration shown after a maintainer marks Steelslayer as released. It includes balloons, ribbons, confetti, an elapsed-since-release timer, and an announcement link. The displayed **October 1, 2027, 00:00 (Japan time)** timestamp is sample preview data, not an official release timestamp.
 
 ### 10. Simulated overdue screen while Steelslayer remains unreleased
 
@@ -102,6 +102,3 @@ This simulated image shows the Steelslayer countdown after its target has passed
 - A screenshot may show a simulated date or state. Check its caption before treating any displayed date or release status as current.
 - The current public countdown is described in the root [README](../../README.md) and [繁體中文 README](../../README_zh_tw.md).
 
-## Official launch-time update (December 11, 2026)
-
-Team Cherry announced 15:00 UTC (December 11, 23:00 Taipei; December 12, 01:30 Adelaide). The earlier Sea of Sorrow countdown used this instant; the screenshots above remain historical records.

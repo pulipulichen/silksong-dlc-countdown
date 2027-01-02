@@ -80,13 +80,13 @@ Team Cherry 公布《悲慟之海》將於 **2026/12/11** 推出後，網站當�
 
 這張圖展示維護者將 DLC 標記為已發售後的慶祝畫面，包含氣球、彩帶、紙花、發售後經過時間，以及可選擇顯示的公告連結。圖中顯示的 **2027/10/01 00:00（Australia/Adelaide）** 只是預覽用的模擬時間，不是官方發售時間。
 
-### 9. Steelslayer 年底倒數結束：早期銀灰三刃版預覽
+### 9. Steelslayer 發售慶祝畫面預覽
 
-![模擬 2028 年 Steelslayer 年底倒數結束後、發售狀態未確認的銀灰三刃畫面](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
+![以氣球與彩帶呈現的 Steelslayer 發售慶祝畫面預覽](../../demo/demo_dlc_2027_steelslayer_released.png)
 
-檔案：[`demo_dlc_2028_steelslayer_countdown_ended.png`](../../demo/demo_dlc_2028_steelslayer_countdown_ended.png)
+檔案：[`demo_dlc_2027_steelslayer_released.png`](../../demo/demo_dlc_2027_steelslayer_released.png)
 
-這是以 **2028/01/02 日本時間**模擬的早期預覽，畫面以銀灰色及三刃標誌顯示網站自訂 2028/01/01 00:00 期限後的經過時間，並標明發售狀態未確認。這張圖保留為舊版設計紀錄；逾期畫面已改回彩虹假髮與紅鼻子面具風格。倒數結束不代表 DLC 已發售。
+這張預覽展示維護者將 Steelslayer 標記為已發售後的慶祝畫面，包含氣球、彩帶、紙花、發售後經過時間，以及公告連結。圖中顯示的 **2027/10/01 00:00（日本時間）** 是預覽用的模擬時間，不是官方發售時間。
 
 ### 10. Steelslayer 逾期但尚未標記為發售的模擬畫面
 
